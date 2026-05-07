@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7 Чудес України - Огляд</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.8; color: #333; margin: 0; background: #f4f7f6; scroll-behavior: smooth; }
+        nav { background: #0057b7; padding: 20px; text-align: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        nav a { color: white; margin: 0 20px; text-decoration: none; font-weight: bold; font-size: 18px; transition: 0.3s; }
+        nav a:hover { color: #ffd700; }
+        .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+        h1.main-title { text-align: center; color: #0057b7; font-size: 42px; margin-bottom: 50px; text-transform: uppercase; }
+        .wonder-card { background: white; border-radius: 20px; overflow: hidden; margin-bottom: 60px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border: 1px solid #eee; padding-bottom: 20px; scroll-margin-top: 100px; }
+        .wonder-card h2 { color: #0057b7; font-size: 32px; margin: 30px 40px 20px 40px; border-left: 5px solid #ffd700; padding-left: 15px; }
+        .wonder-image { width: 100%; height: 450px; background: #e0e0e0; overflow: hidden; margin-bottom: 25px; }
+        .wonder-image img { width: 100%; height: 100%; object-fit: cover; }
+        .wonder-content { padding: 0 40px 20px 40px; }
+        .wonder-content p { font-size: 19px; color: #444; margin-bottom: 20px; text-align: justify; }
+        
+        /* Стиль для додаткових фото фресок */
+        .freska-grid { display: flex; gap: 20px; margin: 20px 0; }
+        .freska-item { flex: 1; text-align: center; }
+        .freska-item img { width: 100%; height: 250px; object-fit: cover; border-radius: 10px; border: 1px solid #ddd; }
+        .freska-item span { display: block; margin-top: 5px; font-size: 14px; color: #666; }
+
+        footer { background: #1a1a1a; color: white; text-align: center; padding: 40px; margin-top: 60px; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Головна</a>
+    <a href="cities.html">7 Чудес</a>
+    <a href="gallery.html">Галерея</a>
+    <a href="about.html">Про нас</a>
+</nav>
+
+<div class="container">
+    <h1 class="main-title">Сім чудес України</h1>
+
+    <!-- 1. Кам’янець -->
+    <article class="wonder-card" id="kamianets">
+        <h2>1. Кам’янець-Подільська фортеця</h2>
+        <div class="wonder-image"><img src="kamianets.jpg" alt="Кам’янець"></div>
+        <div class="wonder-content">
+            <p>Кам’янець-Подільська фортеця — одна з найвідоміших історичних пам’яток України. Вона розташована в місті Кам’янець-Подільський на скелях, які оточує річка Смотрич. Фортеця багато років захищала місто від нападів ворогів, тому її вважають символом мужності та сили.</p>
+            <p>Фортеця має одинадцять башт, і кожна з них має власну назву та цікаву історію. Тут можна побачити старовинні мури, підземелля та вузькі проходи. Сьогодні це одне з найпопулярніших місць для туристів в Україні.</p>
+        </div>
+    </article>
+
+    <!-- 2. Лавра -->
+    <article class="wonder-card" id="lavra">
+        <h2>2. Києво-Печерська лавра</h2>
+        <div class="wonder-image"><img src="lavra.jpg" alt="Лавра"></div>
+        <div class="wonder-content">
+            <p>Києво-Печерська лавра — одна з найдавніших святинь України, заснована ще у XI столітті. Вона знаходиться в Києві на березі Дніпра та є важливим духовним центром для православних християн.</p>
+            <p>Найвідомішою частиною лаври є печери, де зберігаються мощі святих. Також увагу привертають золоті куполи храмів і висока дзвіниця, яку видно з різних частин міста. Лавра поєднує в собі красу архітектури та багату історію України.</p>
+        </div>
+    </article>
+
+    <!-- 3. Софія Київська (З ФОТО ФРЕСОК) -->
+    <article class="wonder-card" id="sofia">
+        <h2>3. Софія Київська</h2>
+        <div class="wonder-image"><img src="sofia.jpg" alt="Софія Київська"></div>
+        <div class="wonder-content">
+            <p>Софія Київська — це стародавній собор у центрі Києва, побудований за часів Ярослава Мудрого. Він є одним із головних символів Київської Русі та української культури.</p>
+            
+            <!-- Блок з фресками -->
+            <div class="freska-grid">
+                <div class="freska-item">
+                    <img src="oranta.jpg" alt="Мозаїка Оранти">
+                    <span>Мозаїка Богоматері Оранти</span>
+                </div>
+                <div class="freska-item">
+                    <img src="freska.jpg" alt="Стародавня фреска">
+                    <span>Фрагмент стародавньої фрески</span>
+                </div>
+            </div>
+
+            <p>Усередині собору збереглися старовинні мозаїки та фрески, яким понад тисячу років. Найвідоміше зображення — мозаїка Оранти. Софія Київська є не лише храмом, а й важливою історичною пам’яткою, що зберігає пам’ять про минуле України.</p>
+        </div>
+    </article>
+
+    <!-- 4. Хортиця -->
+    <article class="wonder-card" id="hortytsia">
+        <h2>4. Острів Хортиця</h2>
+        <div class="wonder-image"><img src="hortytsia.jpg" alt="Хортиця"></div>
+        <div class="wonder-content">
+            <p>Хортиця — найбільший острів на річці Дніпро та одне з найвідоміших місць, пов’язаних із українським козацтвом. Саме тут колись знаходилася Запорозька Січ. Острів поєднує красиву природу та історичні пам’ятки. Тут можна побачити реконструкцію козацького поселення, дізнатися більше про життя козаків та відчути атмосферу минулих часів.</p>
+        </div>
+    </article>
+
+    <!-- 5. Херсонес -->
+    <article class="wonder-card" id="chersonesus">
+        <h2>5. Херсонес Таврійський</h2>
+        <div class="wonder-image"><img src="chersonesus.jpg" alt="Херсонес"></div>
+        <div class="wonder-content">
+            <p>Херсонес Таврійський — це залишки давнього міста, яке заснували греки понад дві тисячі років тому. Пам’ятка знаходиться на узбережжі Чорного моря в Криму. До сьогодні збереглися руїни храмів, стародавні колони та кам’яні вулиці.</p>
+        </div>
+    </article>
+
+    <!-- 6. Хотин -->
+    <article class="wonder-card" id="khotyn">
+        <h2>6. Хотинська фортеця</h2>
+        <div class="wonder-image"><img src="khotyn.jpg" alt="Хотин"></div>
+        <div class="wonder-content">
+            <p>Хотинська фортеця розташована на березі річки Дністер. Це одна з найкраще збережених фортець України, яка вражає своїми високими стінами та величним виглядом. У різні часи фортеця була важливим оборонним пунктом.</p>
+        </div>
+    </article>
+
+    <!-- 7. Університет -->
+    <article class="wonder-card" id="univer">
+        <h2>7. Чернівецький університет</h2>
+        <div class="wonder-image"><img src="univer.jpg" alt="Університет"></div>
+        <div class="wonder-content">
+            <p>Чернівецький національний університет — одна з найкрасивіших будівель України. Раніше тут була Резиденція митрополитів Буковини і Далмації, а сьогодні в будівлі навчаються студенти. Університет відомий своєю незвичайною архітектурою: кольоровими дахами та великими залами.</p>
+        </div>
+    </article>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Сім чудес України. Подорожуй та пишайся!</p>
+</footer>
+
+</body>
+</html>
